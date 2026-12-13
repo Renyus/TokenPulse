@@ -1,0 +1,8 @@
+/target/
+/dist/
+*.pdb
+*.bgra
+*.log
+*.sqlite*
+*.json
+.env
