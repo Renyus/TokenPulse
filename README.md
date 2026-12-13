@@ -57,3 +57,7 @@ cargo build --release --locked
 ```
 
 脚本运行测试，静态链接 C 运行库，映射本机构建路径，收集第三方许可，并将程序、安装包、便携包和校验和写入 dist。项目未把任何个人历史记录编入程序。
+
+## 开源协议
+
+本项目采用 [GNU General Public License v3.0](LICENSE)（GPL-3.0）开源。
